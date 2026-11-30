@@ -133,6 +133,11 @@ void main(void)
 | Released | LOW | LOW | OFF |
 | Pressed | HIGH | HIGH | ON |
 
+## Output
+
+![Uploading image.png…]()
+
+
 ## Applications
 
 - Security alarm systems
